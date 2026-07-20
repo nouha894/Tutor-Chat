@@ -1,0 +1,66 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Sora:wght@400;500;600;700&display=swap");
+
+:root {
+  --ink-950: #0b0f14;
+  --ink-900: #10151d;
+  --ink-800: #171e29;
+  --ink-700: #232c3b;
+  --line: #2b3546;
+  --paper: #e7ebf1;
+  --paper-dim: #9aa7bb;
+  --amber: #e2a63b;
+  --amber-dim: #a97c31;
+  --teal: #4fb0a5;
+  --danger: #d9695f;
+
+  --font-display: "Sora", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--ink-950);
+  background-image:
+    radial-gradient(circle at 15% -10%, rgba(226, 166, 59, 0.08), transparent 40%),
+    radial-gradient(circle at 85% 110%, rgba(79, 176, 165, 0.06), transparent 45%);
+  color: var(--paper);
+  font-family: var(--font-display);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: rgba(226, 166, 59, 0.35);
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--ink-700);
+  border-radius: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+code,
+pre {
+  font-family: var(--font-mono);
+}
